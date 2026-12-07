@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Émilie Mélite – créations textiles et stylisme</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Pacifico&display=swap">
+<style>
+:root{--bg1:#ffe3f3;--bg2:#e6dcff;--card:#ffffffd9;--ink:#3a1d4f;--pink:#ff6fb5;--lilac:#b9a2ff;--sky:#8fe3ff;--lemon:#fff27a;--line:#3a1d4f;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#2b1a3f;--bg2:#1b1840;--card:#3a2656e6;--ink:#fde9f6;--line:#fde9f6}}
+:root[data-theme="dark"]{--bg1:#2b1a3f;--bg2:#1b1840;--card:#3a2656e6;--ink:#fde9f6;--line:#fde9f6}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;font-family:Fredoka,"Trebuchet MS",sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--bg1),var(--bg2)) fixed;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg1)}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);backdrop-filter:blur(8px);border-bottom:3px solid var(--line)}
+nav .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.logo{font-family:Pacifico,cursive;font-size:1.3rem;margin-right:auto;text-decoration:none}
+.pill{font:600 .95rem Fredoka,sans-serif;color:var(--ink);text-decoration:none;border:2px solid var(--line);border-radius:999px;padding:5px 14px;background:linear-gradient(#fff,#ffd3ec 55%,#ffb6df);box-shadow:inset 0 2px 0 #fff,0 2px 0 var(--line);cursor:pointer}
+.pill:hover{filter:brightness(1.05)}
+.pill:focus-visible,.opt:focus-visible,.sw:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.pill.on{background:linear-gradient(#fff,#d9ccff 55%,#b9a2ff)}
+nav .pill{color:#3a1d4f}
+.hero{text-align:center;padding:42px 0 20px}
+h1{font-family:Pacifico,cursive;font-weight:400;font-size:clamp(2.4rem,9vw,4.6rem);line-height:1.1;margin:0;color:var(--pink);-webkit-text-stroke:2px var(--line);paint-order:stroke fill;text-shadow:4px 4px 0 var(--lilac)}
+.hero p{font-size:1.15rem;max-width:34em;margin:14px auto 0}
+h2{font-family:Pacifico,cursive;font-weight:400;font-size:1.9rem;margin:0 0 6px}
+section{padding:34px 0 10px}
+.panel{background:var(--card);border:3px solid var(--line);border-radius:22px;box-shadow:6px 6px 0 var(--lilac);padding:18px}
+.game{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:18px;margin-top:14px}
+@media (max-width:720px){.game{grid-template-columns:1fr}}
+#stage{width:100%;max-width:300px;margin:0 auto;display:block;border:3px solid var(--line);border-radius:18px;background:#fff}
+.tabs,.opts,.sws,.acts{display:flex;flex-wrap:wrap;gap:8px}
+.tabs{margin-bottom:12px}
+.opts{margin:6px 0 14px}
+.opt{font:600 .95rem Fredoka,sans-serif;color:#3a1d4f;border:2px solid var(--line);border-radius:12px;padding:6px 12px;background:#fff;cursor:pointer}
+.opt.on{background:var(--lemon);box-shadow:0 2px 0 var(--line)}
+.sw{width:34px;height:34px;border-radius:50%;border:3px solid var(--line);cursor:pointer;padding:0;box-shadow:inset 0 5px 0 #ffffff80}
+.sw.on{outline:3px solid var(--pink);outline-offset:2px}
+.label{font-weight:600;margin:0}
+.acts{margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:14px}
+.item .ph{aspect-ratio:4/3;border:3px dashed var(--line);border-radius:14px;display:grid;place-items:center;text-align:center;padding:8px;background:repeating-linear-gradient(45deg,#ffffff55 0 10px,#ffffff00 10px 20px);margin-bottom:10px}
+.item h3{margin:0 0 4px;font-size:1.1rem}
+.item p{margin:0 0 10px}
+ul.clean{margin:8px 0 0;padding-left:1.1em}
+footer{text-align:center;padding:30px 0 40px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#haut">Émilie Mélite</a>
+<a class="pill" href="#stylisme">Stylisme</a>
+<a class="pill" href="#boutique">Boutique</a>
+<a class="pill" href="#ateliers">Ateliers</a>
+<a class="pill" href="#apropos">À propos</a>
+</div></nav>
+
+<main class="wrap" id="haut">
+<header class="hero">
+<h1>Émilie Mélite</h1>
+<p>Artiste textile. Appliqué, sérigraphie et tissus de récupération. Habille ton mannequin ci-dessous, puis passe à la boutique.</p>
+</header>
+
+<section id="stylisme">
+<h2>Atelier stylisme</h2>
+<div class="panel">
+<p style="margin:0">Choisis chaque pièce et sa couleur. Ton look se compose en direct.</p>
+<div class="game">
+<svg id="stage" viewBox="0 0 200 360" role="img" aria-label="Mannequin habillé"></svg>
+<div>
+<div class="tabs" id="tabs" role="tablist"></div>
+<p class="label">Modèle</p>
+<div class="opts" id="opts"></div>
+<p class="label">Couleur</p>
+<div class="sws" id="sws"></div>
+<div class="acts">
+<button class="pill" id="rand" type="button">Look au hasard</button>
+<button class="pill" id="reset" type="button">Recommencer</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="boutique">
+<h2>Boutique</h2>
+<p style="margin:0">Pièces uniques et petites séries. Chaque bouton renvoie vers la page d’achat.</p>
+<div class="grid">
+<article class="panel item"><div class="ph">Photo de la toile</div><h3>Toile en appliqué textile</h3><p>Pièce unique, tissus de récupération.</p><a class="pill" href="#boutique">Acheter</a></article>
+<article class="panel item"><div class="ph">Photo de la sérigraphie</div><h3>Sérigraphie sur tissu</h3><p>Impression à la main sur tissu récupéré.</p><a class="pill" href="#boutique">Acheter</a></article>
+<article class="panel item"><div class="ph">Photo de la pièce</div><h3>Nouvelle pièce</h3><p>Titre, dimensions et prix à ajouter.</p><a class="pill" href="#boutique">Acheter</a></article>
+</div>
+</section>
+
+<section id="ateliers">
+<h2>Ateliers</h2>
+<div class="panel">
+<ul class="clean" style="margin-top:0">
+<li>Arts plastiques, le samedi en journée.</li>
+<li>Couture, à partir de 16 ans, 2 h par semaine sur l’année.</li>
+<li>Ateliers de sérigraphie, en cafés créatifs, fablabs et médiathèques.</li>
+</ul>
+</div>
+</section>
+
+<section id="apropos">
+<h2>À propos</h2>
+<div class="panel">
+<p style="margin:0">Je suis artiste et j’enseigne. J’ai un Master en Création Artistique (Toulouse Jean Jaurès), un DNMADe mention Mode et un CAP Vêtement flou. Je vis entre Toulouse et Ivry-sur-Seine, avec des racines en Bretagne. Mon travail part de tissus de récupération : je pense que l’industrie textile est à repenser et que les recycleries ont un rôle à tenir.</p>
+</div>
+</section>
+</main>
+
+<footer class="wrap">
+<a class="pill" href="https://www.instagram.com/emilie.melite" target="_blank" rel="noopener">Instagram @emilie.melite</a>
+</footer>
+
+<script>
+var SKIN="#ffd9c7",INK="#3a1d4f";
+var PAL=["#ff6fb5","#b9a2ff","#8fe3ff","#fff27a","#ffffff","#3a1d4f","#8fe08a","#ff9a5a"];
+function cap(c){return '<path d="M72 62 Q74 28 100 28 Q126 28 128 62 Q112 44 100 46 Q88 44 72 62Z" fill="'+c+'"/>'}
+var CATS=[
+{k:"fond",l:"Fond",o:[
+ {n:"Uni",f:function(c){return '<rect width="200" height="360" fill="'+c+'"/>'}},
+ {n:"Pois",f:function(c){var s='<rect width="200" height="360" fill="'+c+'"/>';for(var y=0;y<360;y+=40)for(var x=(y/40%2)*20;x<200;x+=40)s+='<circle cx="'+x+'" cy="'+y+'" r="8" fill="#fff" opacity=".55"/>';return s}},
+ {n:"Rayures",f:function(c){var s='<rect width="200" height="360" fill="'+c+'"/>';for(var x=0;x<200;x+=40)s+='<rect x="'+x+'" width="20" height="360" fill="#fff" opacity=".4"/>';return s}}]},
+{k:"cheveux",l:"Cheveux",o:[
+ {n:"Couettes",b:function(c){return '<circle cx="62" cy="80" r="15" fill="'+c+'"/><circle cx="138" cy="80" r="15" fill="'+c+'"/>'},f:cap},
+ {n:"Carré",b:function(c){return '<path d="M70 60 Q70 25 100 25 Q130 25 130 60 L133 105 L67 105Z" fill="'+c+'"/>'},f:cap},
+ {n:"Longs",b:function(c){return '<path d="M68 60 Q68 22 100 22 Q132 22 132 60 L138 160 L62 160Z" fill="'+c+'"/>'},f:cap},
+ {n:"Chignon",b:function(c){return '<circle cx="100" cy="20" r="14" fill="'+c+'"/>'},f:cap}]},
+{k:"haut",l:"Haut",o:[
+ {n:"Débardeur",f:function(c){return '<path d="M82 104 L118 104 L117 192 L83 192Z" fill="'+c+'"/><rect x="84" y="90" width="7" height="16" fill="'+c+'"/><rect x="109" y="90" width="7" height="16" fill="'+c+'"/>'}},
+ {n:"T-shirt",f:function(c){return '<path d="M80 102 L117 102 L118 192 L82 192Z M80 102 L60 130 L72 142 L82 124Z M120 102 L140 130 L128 142 L118 124Z" fill="'+c+'"/>'}},
+ {n:"Crop top",f:function(c){return '<path d="M81 102 L119 102 L118 152 L82 152Z M80 102 L66 122 L76 130 L82 118Z M120 102 L134 122 L124 130 L118 118Z" fill="'+c+'"/>'}},
+ {n:"Pull oversize",f:function(c){return '<path d="M76 100 L124 100 L129 208 L71 208Z M76 102 L56 186 L69 190 L84 122Z M124 102 L144 186 L131 190 L116 122Z" fill="'+c+'"/>'}}]},
+{k:"bas",l:"Bas",o:[
+ {n:"Jupe plissée",f:function(c){return '<path d="M82 188 L118 188 L140 262 L60 262Z" fill="'+c+'"/><path d="M92 190 L84 262 M100 190 L100 262 M108 190 L116 262" stroke="#0003" stroke-width="2"/>'}},
+ {n:"Jean large",f:function(c){return '<path d="M82 188 L118 188 L126 322 L102 322 L100 218 L98 322 L74 322Z" fill="'+c+'"/>'}},
+ {n:"Short",f:function(c){return '<path d="M82 188 L118 188 L122 246 L101 246 L100 220 L99 246 L78 246Z" fill="'+c+'"/>'}},
+ {n:"Jupe longue",f:function(c){return '<path d="M82 188 L118 188 L148 324 L52 324Z" fill="'+c+'"/>'}}]},
+{k:"pieds",l:"Chaussures",o:[
+ {n:"Baskets",f:function(c){return '<ellipse cx="88" cy="336" rx="15" ry="8" fill="'+c+'"/><ellipse cx="112" cy="336" rx="15" ry="8" fill="'+c+'"/><rect x="73" y="340" width="30" height="4" rx="2" fill="#fff"/><rect x="97" y="340" width="30" height="4" rx="2" fill="#fff"/>'}},
+ {n:"Bottes",f:function(c){return '<rect x="80" y="292" width="19" height="50" rx="7" fill="'+c+'"/><rect x="101" y="292" width="19" height="50" rx="7" fill="'+c+'"/>'}},
+ {n:"Ballerines",f:function(c){return '<ellipse cx="90" cy="334" rx="11" ry="5" fill="'+c+'"/><ellipse cx="110" cy="334" rx="11" ry="5" fill="'+c+'"/>'}},
+ {n:"Aucune",f:function(){return ''}}]},
+{k:"acc",l:"Accessoire",o:[
+ {n:"Lunettes",f:function(c){return '<circle cx="90" cy="62" r="9" fill="#fff4" stroke="'+c+'" stroke-width="3"/><circle cx="110" cy="62" r="9" fill="#fff4" stroke="'+c+'" stroke-width="3"/><path d="M99 62 L101 62" stroke="'+c+'" stroke-width="3"/>'}},
+ {n:"Nœud",f:function(c){return '<path d="M78 40 L60 30 L62 52Z M78 40 L96 30 L94 52Z" fill="'+c+'"/><circle cx="78" cy="40" r="5" fill="'+c+'"/>'}},
+ {n:"Collier",f:function(c){return '<path d="M86 106 Q100 128 114 106" fill="none" stroke="'+c+'" stroke-width="3"/><circle cx="100" cy="123" r="5" fill="'+c+'"/>'}},
+ {n:"Béret",f:function(c){return '<ellipse cx="106" cy="34" rx="28" ry="11" fill="'+c+'"/><circle cx="108" cy="22" r="3.5" fill="'+c+'"/>'}},
+ {n:"Sac",f:function(c){return '<path d="M82 104 L54 186" stroke="'+c+'" stroke-width="3" fill="none"/><rect x="40" y="180" width="30" height="24" rx="5" fill="'+c+'"/>'}},
+ {n:"Aucun",f:function(){return ''}}]}
+];
+var DEF={fond:[0,0],cheveux:[1,5],haut:[1,0],bas:[0,1],pieds:[0,4],acc:[5,0]};
+var st={},cur="haut";
+function init(){for(var k in DEF)st[k]={i:DEF[k][0],c:PAL[DEF[k][1]]}}
+function pick(k){var C=CATS.filter(function(x){return x.k==k})[0];return C.o[st[k].i]}
+function draw(){
+ var h=pick("cheveux"),c=st.cheveux.c,s="";
+ s+=pick("fond").f(st.fond.c);
+ s+=h.b(c);
+ s+='<rect x="83" y="190" width="15" height="145" rx="7" fill="'+SKIN+'"/><rect x="102" y="190" width="15" height="145" rx="7" fill="'+SKIN+'"/>';
+ s+='<path d="M80 100 Q100 94 120 100 L117 195 L83 195Z" fill="'+SKIN+'"/><path d="M80 104 L62 182 M120 104 L138 182" stroke="'+SKIN+'" stroke-width="10" stroke-linecap="round"/><rect x="92" y="80" width="16" height="26" fill="'+SKIN+'"/>';
+ s+=pick("bas").f(st.bas.c);
+ s+=pick("haut").f(st.haut.c);
+ s+=pick("pieds").f(st.pieds.c);
+ s+='<ellipse cx="100" cy="60" rx="26" ry="29" fill="'+SKIN+'"/><circle cx="90" cy="62" r="2.6" fill="'+INK+'"/><circle cx="110" cy="62" r="2.6" fill="'+INK+'"/><ellipse cx="82" cy="72" rx="5" ry="3" fill="#ff9ac8" opacity=".7"/><ellipse cx="118" cy="72" rx="5" ry="3" fill="#ff9ac8" opacity=".7"/><path d="M94 76 Q100 82 106 76" stroke="'+INK+'" stroke-width="2" fill="none" stroke-linecap="round"/>';
+ s+=h.f(c);
+ s+=pick("acc").f(st.acc.c);
+ document.getElementById("stage").innerHTML=s;
+}
+function ui(){
+ var t=document.getElementById("tabs"),o=document.getElementById("opts"),w=document.getElementById("sws");
+ t.innerHTML="";o.innerHTML="";w.innerHTML="";
+ CATS.forEach(function(C){var b=document.createElement("button");b.type="button";b.className="pill"+(C.k==cur?" on":"");b.textContent=C.l;b.onclick=function(){cur=C.k;ui()};t.appendChild(b)});
+ var C=CATS.filter(function(x){return x.k==cur})[0];
+ C.o.forEach(function(op,i){var b=document.createElement("button");b.type="button";b.className="opt"+(st[cur].i==i?" on":"");b.textContent=op.n;b.onclick=function(){st[cur].i=i;draw();ui()};o.appendChild(b)});
+ PAL.forEach(function(col){var b=document.createElement("button");b.type="button";b.className="sw"+(st[cur].c==col?" on":"");b.style.background=col;b.setAttribute("aria-label","Couleur "+col);b.onclick=function(){st[cur].c=col;draw();ui()};w.appendChild(b)});
+}
+function rnd(a){return a[Math.floor(Math.random()*a.length)]}
+document.getElementById("rand").onclick=function(){CATS.forEach(function(C){st[C.k]={i:Math.floor(Math.random()*C.o.length),c:rnd(PAL)}});draw();ui()};
+document.getElementById("reset").onclick=function(){init();draw();ui()};
+init();draw();ui();
+</script>
+</body>
+</html>
